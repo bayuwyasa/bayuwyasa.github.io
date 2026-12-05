@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bayuwyasa™ — Director & Photographer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= NAVIGASI 3 BAGIAN ALA SHORTSTACHE ================= -->
+    <header class="site-header">
+    <a onclick="navigateTo('home')" class="brand-logo">bayuwyasa<sup>TM</sup></a>
+
+    <nav class="nav-links">
+      <a onclick="navigateTo('home')" data-nav="home" class="active">Home</a>
+      <a onclick="navigateTo('professional')" data-nav="professional">Professional</a>
+      <a onclick="navigateTo('personal')" data-nav="personal">Personal</a>
+      <a onclick="navigateTo('film')" data-nav="film">Film</a>
+      <a onclick="navigateTo('about')" data-nav="about">About</a>
+      <a href="https://www.instagram.com/bayuwyasa/" target="_blank">Contact</a>
+    </nav>
+  </header>
+
+   <!-- ================= 1. HALAMAN HOME (SPLIT SCREEN ALA SHORTSTACHE) ================= -->
+  <section id="view-home" class="page-view active">
+    <div class="split-cover">
+      
+      <!-- Sisi Kiri: Foto Penuh -->
+      <div class="cover-left">
+        <img src="assets/fotodiri.jpg" alt="Bayu Wyasa">
+      </div>
+
+      <!-- Sisi Kanan: Putih Bersih + Logo + Teks + Sosmed -->
+      <div class="cover-right">
+        <div class="cover-brand">bayuwyasa<sup>TM</sup></div>
+
+        <div class="cover-center">
+          <h1 class="cover-tagline">Tell Story Through Visual</h1>
+          <p class="cover-role">Photographer / Cinematographer</p>
+          <button onclick="navigateTo('professional')" class="cover-btn">VIEW WORK</button>
+        </div>
+
+                <div class="cover-socials">
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/bayuwyasa/" target="_blank" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <!-- YouTube -->
+          <a href="https://www.youtube.com/@Wyasaa" target="_blank" aria-label="YouTube">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+          <!-- Email -->
+          <a href="mailto:hello@bayuwyasa.com" aria-label="Email">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 2. HALAMAN PROFESSIONAL ================= -->
+  <section id="view-professional" class="page-view">
+    <main class="inner-container">
+      <div class="section-header">
+        <h1>Professional Work</h1>
+        <p>Graduation & Wedding</p>
+      </div>
+      <div id="grid-professional" class="editorial-grid"></div>
+    </main>
+    <footer class="site-footer">
+      <span>&copy; 2026 bayuwyasa™</span>
+      <span>Jakarta & Bekasi, Indonesia</span>
+    </footer>
+  </section>
+
+  <!-- ================= 3. HALAMAN PERSONAL ================= -->
+  <section id="view-personal" class="page-view">
+    <main class="inner-container">
+              <div class="section-header">
+          <h1>Personal Project</h1>
+          <p>Independent visual stories, street frames, and quiet moments captured between commercial work.</p>
+        </div>
+      <div id="grid-personal" class="editorial-grid"></div>
+    </main>
+    <footer class="site-footer">
+      <span>&copy; 2026 bayuwyasa™</span>
+      <span>Jakarta & Bekasi, Indonesia</span>
+    </footer>
+  </section>
+
+  <!-- ================= 4. HALAMAN FILM ================= -->
+  <section id="view-film" class="page-view">
+    <main class="inner-container">
+      <div class="section-header">
+        <h1>Film</h1>
+<p>Selected moving images, visual narratives, and short films.</p>
+      </div>
+      <div id="grid-film" class="editorial-grid film-grid"></div>
+    </main>
+    <footer class="site-footer">
+      <span>&copy; 2026 bayuwyasa™</span>
+      <span>Jakarta & Bekasi, Indonesia</span>
+    </footer>
+  </section>
+
+  <!-- ================= 5. HALAMAN DETAIL PROYEK + PROJECT INDEX ================= -->
+  <section id="view-detail" class="page-view">
+    <main class="inner-container">
+      <a id="detail-back" class="back-btn">&larr; Back to work</a>
+      
+      <div class="detail-header">
+        <h1 id="detail-title">Project Title</h1>
+        <p id="detail-meta" class="detail-meta">Category // 2026</p>
+        <p id="detail-story" class="detail-story"></p>
+      </div>
+
+      <div id="detail-gallery" class="detail-gallery"></div>
+
+      <!-- Project Index di Bawah Halaman Ala Shortstache -->
+      <div class="project-index">
+        <h4>Project Index //</h4>
+        <div id="project-index-list" class="index-list"></div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <span>&copy; 2026 bayuwyasa™</span>
+      <span>Jakarta & Bekasi, Indonesia</span>
+    </footer>
+  </section>
+
+  <!-- ================= 6. HALAMAN ABOUT ================= -->
+  <section id="view-about" class="page-view">
+    <main class="inner-container">
+      <div class="about-grid">
+        <div class="about-photo">
+          <img src="assets/fotodiri.jpg" alt="Bayu Wyasa">
+        </div>
+        <div class="about-text">
+          <h1>Who I am</h1>
+          <p>Bayu Wyasa is a director, cinematographer, and photographer focused on atmospheric visual storytelling—blending natural light, analog textures, and deliberate pacing.</p>
+          <p>Working across commercial brand campaigns, behind-the-scenes documentaries, and personal street essays, every frame is built to feel grounded, honest, and cinematic.</p>
+
+          <div class="about-list-group">
+            <h3>Selected Clients & Collaborations</h3>
+            <p>1Hora, HMNS, Sixth Creative, Mie Sedaap</p>
+          </div>
+
+          <div class="about-list-group">
+            <h3>Camera & Format</h3>
+            <p>Digital Cinema, 35mm Analog Stills, 4:3 & 16:9 Aspect Ratios</p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <span>&copy; 2026 bayuwyasa™</span>
+      <span>Jakarta & Bekasi, Indonesia</span>
+    </footer>
+  </section>
+
+  <!-- ================= 7. HALAMAN CONTACT ================= -->
+  <section id="view-contact" class="page-view">
+    <main class="inner-container">
+      <div class="contact-box">
+        <h1>Get in touch //</h1>
+        <p>Available for commercial directing, cinematography, photography commissions, and creative collaborations.</p>
+
+        <div class="contact-links">
+          <a href="mailto:hello@bayuwyasa.com">
+            <span>Email</span>
+            <span>hello@bayuwyasa.com &nearr;</span>
+          </a>
+          <a href="https://instagram.com" target="_blank">
+            <span>Instagram</span>
+            <span>@bayuwyasa &nearr;</span>
+          </a>
+          <a href="https://youtube.com" target="_blank">
+            <span>YouTube / Showreel</span>
+            <span>Watch Channel &nearr;</span>
+          </a>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <span>&copy; 2026 bayuwyasa™</span>
+      <span>Jakarta & Bekasi, Indonesia</span>
+    </footer>
+  </section>
+
+  <!-- ================= LIGHTBOX PERBESAR FOTO ================= -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Fullsize Preview">
+  </div>
+
+  <!-- ================= JAVASCRIPT PENGATUR INTERAKSI ================= -->
+  <script>
+    // DATA PROYEK (Nanti foto & teksnya tinggal kamu ganti di bagian ini)
+    const projectsData = [
+                 {
+        id: 'proyek-pertama',
+        category: 'professional',
+        title: 'Graduation',
+        meta: 'Graduation Photography // 2026',
+        cover: 'assets/foto6.jpg',
+        story: 'A quiet celebration of milestones and new beginnings. Captured in natural light, focusing on honest expressions, subtle details, and timeless portraits.',
+        images: [
+          'assets/foto6.jpg',
+          'assets/foto7.jpg',
+          'assets/foto8.jpg',
+          'assets/foto9.jpg',
+          'assets/foto10.jpg',
+          'assets/foto11.jpg'
+        ]
+      },
+            {
+        id: 'proyek-wedding',
+        category: 'professional',
+        title: 'Wedding',
+        meta: 'Wedding Photography // 2026',
+        cover: 'assets/foto12.jpg',
+        story: 'Intimate moments, unscripted emotions, and timeless frames from a celebration of love.',
+        images: [
+          'assets/foto12.jpg',
+          'assets/foto13.jpg',
+          'assets/foto14.jpg',
+          'assets/foto15.jpg'
+        ]
+      },
+            {
+        id: 'jakarta-transit-35mm',
+        category: 'personal',
+        title: '1 Hari Untuk Selamanya',
+        meta: 'Instagram Reels // 2026',
+        cover: 'assets/coverreels.jpg',
+        externalUrl: 'https://www.instagram.com/p/DW9beBzEzBA/'
+      },
+
+            {
+        id: 'film-project-1',
+        category: 'film',
+        title: 'Jika Namaku Tak Lagi Kau Sebut',
+        meta: 'Short Film // 2026',
+        cover: 'assets/coveryoutube.jpg',
+        link: 'https://www.youtube.com/watch?v=lHflzKZzbaA'
+      },
+    ];
+
+    // Render kartu proyek ke masing-masing grid
+    function renderGrids() {
+      ['professional', 'personal', 'film'].forEach(cat => {
+        const grid = document.getElementById(`grid-${cat}`);
+        const items = projectsData.filter(p => p.category === cat);
+        grid.innerHTML = items.map(item => `
+          <article class="work-item" onclick="openProject('${item.id}')">
+            <img src="${item.cover}" alt="${item.title}">
+            <div class="work-overlay">
+              <h3>${item.title}</h3>
+              <span>${item.meta}</span>
+            </div>
+          </article>
+        `).join('');
+      });
+    }
+
+    // Pindah antar halaman utama
+    function navigateTo(page) {
+      document.querySelectorAll('.page-view').forEach(v => v.classList.remove('active'));
+      document.getElementById(`view-${page}`).classList.add('active');
+
+      // Update menu aktif
+      document.querySelectorAll('[data-nav]').forEach(link => {
+        link.classList.toggle('active', link.getAttribute('data-nav') === page);
+      });
+
+      // Home pakai tema gelap fullscreen, halaman lain tema putih galeri
+      if (page === 'home') {
+        document.body.classList.remove('light-theme');
+      } else {
+        document.body.classList.add('light-theme');
+      }
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+        // Buka halaman detail proyek
+    function openProject(projectId) {
+      const project = projectsData.find(p => p.id === projectId);
+      if (!project) return;
+
+      if (project.externalUrl) {
+        window.open(project.externalUrl, '_blank');
+        return;
+      }
+      document.getElementById('detail-title').textContent = project.title;
+      document.getElementById('detail-meta').textContent = project.meta;
+      document.getElementById('detail-story').textContent = project.story;
+
+      // Tombol kembali sesuai kategori proyek
+      const backBtn = document.getElementById('detail-back');
+      backBtn.onclick = () => navigateTo(project.category);
+
+      // Isi video (jika ada) + galeri foto
+      const gallery = document.getElementById('detail-gallery');
+      let contentHTML = '';
+
+      if (project.videoEmbed) {
+        contentHTML += `
+          <div style="width:100%; aspect-ratio:16/9; background:#000;">
+            <iframe src="${project.videoEmbed}" style="width:100%; height:100%; border:none;" allowfullscreen></iframe>
+          </div>
+        `;
+      }
+
+      contentHTML += project.images.map(imgUrl => `
+        <img src="${imgUrl}" alt="${project.title}" onclick="openLightbox('${imgUrl}')">
+      `).join('');
+
+      gallery.innerHTML = contentHTML;
+
+      // Isi Project Index di bawah halaman
+      const indexList = document.getElementById('project-index-list');
+      indexList.innerHTML = projectsData.map(p => `
+        <a class="index-link ${p.id === project.id ? 'current' : ''}" onclick="openProject('${p.id}')">
+          ${p.title}
+        </a>
+      `).join('');
+
+      document.querySelectorAll('.page-view').forEach(v => v.classList.remove('active'));
+      document.getElementById('view-detail').classList.add('active');
+      document.body.classList.add('light-theme');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Lightbox perbesar foto
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+
+    // Jalankan saat pertama dimuat
+    renderGrids();
+  </script>
+
+</body>
+</html>
