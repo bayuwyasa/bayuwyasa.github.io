@@ -255,7 +255,7 @@
         const grid = document.getElementById(`grid-${cat}`);
         const items = projectsData.filter(p => p.category === cat);
         grid.innerHTML = items.map(item => `
-          <article class="work-item" onclick="${item.link ? `window.open('${item.link}', '_blank')` : `openProject('${item.id}')`}">
+          <article class="work-item" onclick="openProject('${item.id}')">
             <img src="${item.cover}" alt="${item.title}">
             <div class="work-overlay">
               <h3>${item.title}</h3>
@@ -289,6 +289,10 @@
         // Buka halaman detail proyek
     function openProject(projectId) {
       const project = projectsData.find(p => p.id === projectId);
+      if (project.link) {
+  window.open(project.link, '_blank');
+  return;
+}
       if (!project) return;
 
       if (project.externalUrl) {
