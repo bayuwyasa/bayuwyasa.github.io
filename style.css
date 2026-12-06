@@ -569,3 +569,78 @@ body:not(.light-theme) .site-header {
     opacity: 1; /* Di HP judul langsung terlihat */
   }
 }
+/* ================= TEMA GELAP (LATAR HITAM & TEKS PUTIH) ================= */
+html,
+body,
+body.light-theme,
+.page-view,
+.editorial-grid,
+.site-footer {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Teks dan tautan di luar header berwarna putih */
+.page-view h1,
+.page-view h2,
+.page-view h3,
+.page-view h4,
+.page-view p,
+.page-view span,
+.page-view a,
+.page-view li,
+.site-footer span,
+.site-footer a {
+  color: #ffffff !important;
+}
+
+/* Garis pemisah tipis agar tetap terlihat di latar hitam */
+.page-view hr,
+.site-footer,
+.about-section,
+.contact-row {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Halaman Cover Awal (Split Screen) */
+.split-cover,
+.cover-right {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+.cover-brand,
+.cover-tagline,
+.cover-role {
+  color: #ffffff !important;
+}
+
+.cover-btn {
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+.cover-btn:hover {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+.cover-socials a {
+  color: #ffffff !important;
+}
+
+/* Galeri Detail Proyek (Popup) */
+[id*="modal"],
+[class*="modal"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+[id*="modal"] h1,
+[id*="modal"] h2,
+[id*="modal"] h3,
+[id*="modal"] p,
+[id*="modal"] span,
+[id*="modal"] button {
+  color: #ffffff !important;
+}
