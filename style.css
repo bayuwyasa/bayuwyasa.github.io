@@ -277,19 +277,39 @@ body:not(.light-theme) .site-header {
   transform: scale(1.02);
 }
 
-/* Judul muncul halus di pojok kiri bawah saat kursor diarahkan */
+/* Judul muncul di tengah kiri ala Shortstache pas kursor diarahin ke foto */
 .work-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0) 50%);
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.25) 55%, rgba(0, 0, 0, 0.15) 100%);
   opacity: 0;
-  transition: opacity 0.35s ease;
+  transition: opacity 0.3s ease;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  padding: 36px 48px;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0 48px;
   color: #ffffff;
 }
+
+.work-item:hover .work-overlay {
+  opacity: 1;
+}
+
+.work-overlay h3 {
+  font-family: 'Barlow Condensed', sans-serif !important;
+  font-size: clamp(22px, 2.2vw, 28px) !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  color: #ffffff !important;
+  margin: 0 !important;
+}
+
+.work-overlay span {
+  display: none !important;
+}
+
 
 .work-item:hover .work-overlay {
   opacity: 1;
